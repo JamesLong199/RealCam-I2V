@@ -1,0 +1,33 @@
+diffusers
+accelerate<1.8
+transformers
+numpy<2
+torch==2.6
+torchvision
+torchcodec==0.0.2
+sentencepiece
+gradio
+imageio
+imageio-ffmpeg
+moviepy
+wandb
+deepspeed<0.17
+peft
+decord
+opencv-python
+tensorboard
+open_clip_torch==2.22.0
+einops
+fairscale
+timm
+pillow
+xfuser
+# flash-attn<2.8
+xformers
+lightning
+mmcv
+html4vision
+plyfile
+open3d
+pyvirtualdisplay
+# qwen_vl_utls[decord]
